@@ -1,0 +1,9 @@
+Model,Data,Accuracy,Precision,Recall,F1,ROC-AUC
+Baseline (always 'no default'),Train,0.779,0.0,0.0,0.0,0.5
+Baseline (always 'no default'),Test,0.779,0.0,0.0,0.0,0.5
+Logistic Regression,Train,0.7,0.393,0.657,0.492,0.746
+Logistic Regression,Test,0.691,0.382,0.642,0.479,0.737
+Random Forest,Train,0.816,0.57,0.694,0.626,0.893
+Random Forest,Test,0.779,0.5,0.587,0.54,0.779
+Gradient Boosting,Train,0.762,0.473,0.666,0.553,0.807
+Gradient Boosting,Test,0.745,0.447,0.638,0.525,0.78

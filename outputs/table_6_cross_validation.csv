@@ -1,0 +1,4 @@
+Model,CV train AUC,CV validation AUC,Std,Best parameters
+Logistic Regression,0.7466,0.7441,0.0073,"{'C': 10, 'k': 'all'}"
+Random Forest,0.8922,0.7832,0.0074,"{'max_depth': 20, 'min_samples_leaf': 20, 'k': 'all'}"
+Gradient Boosting,0.8051,0.7826,0.0076,"{'learning_rate': 0.1, 'max_leaf_nodes': 7, 'k': 'all'}"
